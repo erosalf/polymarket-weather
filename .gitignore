@@ -1,0 +1,18 @@
+# Secretos — NUNCA en Git
+.env
+*.key
+*.pem
+
+# Logs
+signals.log
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
